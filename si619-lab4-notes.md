@@ -9,3 +9,4 @@ OR
 ```
 python3 -m http.server
 ```
+- In Google Chrome, type: localhost:8000 in your browser address bar and hit enter.
