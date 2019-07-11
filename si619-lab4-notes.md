@@ -18,4 +18,4 @@ __scale types__:
 D3 offers the following types of scale types:
 * Scales with continuous input and continuous outputs (e.g., scaleLinear, scaleTime)
 * Scales with continuous input and discrete outputs (e.g., scaleQuantile )
-** Scales with discrete input and discrete outputs (e.g., scaleOrdnial, scaleBand)
+* Scales with discrete input and discrete outputs (e.g., scaleOrdnial, scaleBand)
