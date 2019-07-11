@@ -10,3 +10,6 @@ OR
 python3 -m http.server
 ```
 - In Google Chrome, type: localhost:8000 in your browser address bar and hit enter.
+
+__scale functions__:
+D3 offers several useful functions that do the calculations for us. These are broadly called scale functions.
