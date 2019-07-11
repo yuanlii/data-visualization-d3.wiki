@@ -13,3 +13,9 @@ python3 -m http.server
 
 __scale functions__:
 D3 offers several useful functions that do the calculations for us. These are broadly called scale functions.
+
+__scale types__
+D3 offers the following types of scale types:
+• Scales with continuous input and continuous outputs (e.g., scaleLinear, scaleTime)
+• Scales with continuous input and discrete outputs (e.g., scaleQuantile )
+• Scales with discrete input and discrete outputs (e.g., scaleOrdnial, scaleBand)
