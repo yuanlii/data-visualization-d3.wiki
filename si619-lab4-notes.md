@@ -283,7 +283,7 @@ final result:
 ![img](https://github.com/yuanlii/data-visualization-d3/blob/master/si649/lab_img/lab_4.png)
 
 
-Debugging:
+Debugging Processes:
 Need to adjust the scale of the y-axis accordingly; remember to user parseInt().
 ```
 var y = d3.scaleLinear()
