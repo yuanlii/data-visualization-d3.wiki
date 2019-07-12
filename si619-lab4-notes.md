@@ -278,3 +278,6 @@ year,category,n
 2004,health & fitness,379
 ...
 ```
+
+final result:
+![img](https://github.com/yuanlii/data-visualization-d3/blob/master/si649/lab_img/lab_4.png)
