@@ -23,7 +23,7 @@ D3 offers the following types of scale types:
 
 __forEach()__:
 方法对数组的每个元素执行一次提供的函数。
-```d3
+```javascript
 var array1 = ['a', 'b', 'c'];
 
 array1.forEach(function(element) {
