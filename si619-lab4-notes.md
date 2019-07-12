@@ -19,3 +19,18 @@ D3 offers the following types of scale types:
 * Scales with continuous input and continuous outputs (e.g., scaleLinear, scaleTime)
 * Scales with continuous input and discrete outputs (e.g., scaleQuantile )
 * Scales with discrete input and discrete outputs (e.g., scaleOrdnial, scaleBand)
+
+
+__forEach()__:
+方法对数组的每个元素执行一次提供的函数。
+```d3
+var array1 = ['a', 'b', 'c'];
+
+array1.forEach(function(element) {
+  console.log(element);
+});
+
+// expected output: "a"
+// expected output: "b"
+// expected output: "c"
+```
