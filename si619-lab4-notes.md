@@ -266,3 +266,14 @@ complete codes for index.html:
 
 ```
 
+snippet of data.csv:
+```csv
+year,category,n
+2004,"clothing, beauty, & fashion",141
+2004,computers & internet,2489
+2004,education,151
+2004,food & drink,275
+2004,grab bag,285
+2004,health & fitness,379
+...
+```
