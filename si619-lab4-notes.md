@@ -290,5 +290,5 @@ var y = d3.scaleLinear()
             .domain([0, d3.max(data, function (d) { return parseInt(d.n); })])  
             .range([height, 0]);
 ```
-
+If not sure where is the problem, constantly use console.log() to print out the results and debug.
 
