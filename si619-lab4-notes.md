@@ -21,7 +21,7 @@ D3 offers the following types of scale types:
 * Scales with discrete input and discrete outputs (e.g., scaleOrdnial, scaleBand)
 
 
-__forEach()__:
+[__forEach()__](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach):
 方法对数组的每个元素执行一次提供的函数。
 ```javascript
 var array1 = ['a', 'b', 'c'];
@@ -34,3 +34,4 @@ array1.forEach(function(element) {
 // expected output: "b"
 // expected output: "c"
 ```
+
